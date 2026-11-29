@@ -21,7 +21,7 @@
                 "open_issues": 4,
                 "owner": "ssloy",
                 "repo": "tinyrenderer",
-                "stars": 24591,
+                "stars": 24592,
                 "topics": [
                   "3d",
                   "3d-graphics",
@@ -67,10 +67,10 @@
                 "language": "Jupyter Notebook",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-26T15:25:17Z",
-                "open_issues": 5,
+                "open_issues": 8,
                 "owner": "rasbt",
                 "repo": "LLMs-from-scratch",
-                "stars": 109175,
+                "stars": 109258,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -111,7 +111,7 @@
                 "open_issues": 46,
                 "owner": "langchain-ai",
                 "repo": "rag-from-scratch",
-                "stars": 10195,
+                "stars": 10200,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:41:04.127Z"
@@ -132,7 +132,7 @@
                 "open_issues": 4,
                 "owner": "rasbt",
                 "repo": "reasoning-from-scratch",
-                "stars": 5920,
+                "stars": 6003,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -173,7 +173,7 @@
                 "open_issues": 8,
                 "owner": "itsdecodingai",
                 "repo": "building-a-coding-agent-from-scratch-course",
-                "stars": 1290,
+                "stars": 1308,
                 "topics": [
                   "ai-agent",
                   "ai-coding-assistant",
@@ -396,7 +396,7 @@
                 "open_issues": 15,
                 "owner": "p8952",
                 "repo": "bocker",
-                "stars": 12721,
+                "stars": 12722,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:41:04.127Z"
@@ -573,7 +573,7 @@
                 "open_issues": 0,
                 "owner": "roiamiel1",
                 "repo": "Build-Deep-Learning-From-Scratch",
-                "stars": 77,
+                "stars": 78,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:41:04.127Z"
@@ -628,7 +628,7 @@
                 "open_issues": 129,
                 "owner": "cfenollosa",
                 "repo": "os-tutorial",
-                "stars": 30836,
+                "stars": 30837,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:41:04.127Z"
@@ -649,7 +649,7 @@
                 "open_issues": 66,
                 "owner": "s-matyukevich",
                 "repo": "raspberry-pi-os",
-                "stars": 13963,
+                "stars": 13965,
                 "topics": [
                   "arm",
                   "armv8",
@@ -714,7 +714,7 @@
                 "open_issues": 84,
                 "owner": "BrunoLevy",
                 "repo": "learn-fpga",
-                "stars": 3801,
+                "stars": 3803,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:41:04.127Z"
@@ -763,7 +763,7 @@
                 "open_issues": 25,
                 "owner": "DoctorWkt",
                 "repo": "acwj",
-                "stars": 13527,
+                "stars": 13540,
                 "topics": [
                   "c",
                   "compiler",
@@ -789,7 +789,7 @@
                 "open_issues": 58,
                 "owner": "kanaka",
                 "repo": "mal",
-                "stars": 10775,
+                "stars": 10776,
                 "topics": [
                   "bash",
                   "c",
@@ -852,7 +852,7 @@
                 "open_issues": 4,
                 "owner": "nornagon",
                 "repo": "jonesforth",
-                "stars": 1139,
+                "stars": 1141,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:41:04.127Z"
@@ -894,7 +894,7 @@
                 "open_issues": 0,
                 "owner": "lotabout",
                 "repo": "Let-s-build-a-compiler",
-                "stars": 589,
+                "stars": 588,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:41:04.127Z"
@@ -1022,10 +1022,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-07-26T02:43:08Z",
-                "open_issues": 444,
+                "open_issues": 445,
                 "owner": "trekhleb",
                 "repo": "javascript-algorithms",
-                "stars": 196766,
+                "stars": 196768,
                 "topics": [
                   "algorithm",
                   "algorithms",
@@ -1055,7 +1055,7 @@
                 "open_issues": 29,
                 "owner": "relativty",
                 "repo": "Relativty",
-                "stars": 7278,
+                "stars": 7277,
                 "topics": [
                   "diy",
                   "hardware",
@@ -1084,7 +1084,7 @@
                 "open_issues": 7,
                 "owner": "EmilHernvall",
                 "repo": "dnsguide",
-                "stars": 4702,
+                "stars": 4703,
                 "topics": [
                   "dns",
                   "dns-server",
@@ -1113,7 +1113,7 @@
                 "open_issues": 33,
                 "owner": "jamesroutley",
                 "repo": "write-a-hash-table",
-                "stars": 4403,
+                "stars": 4404,
                 "topics": [
                   "c",
                   "data-structures",
@@ -1322,7 +1322,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:25:11.097Z",
+    "last_updated": "2026-11-29T12:38:39.582Z",
     "original_repository_info": {
       "archived": false,
       "description": "Master programming by recreating your favorite technologies from scratch.",
@@ -1334,7 +1334,7 @@
       "open_issues": 647,
       "owner": "codecrafters-io",
       "repo": "build-your-own-x",
-      "stars": 566115,
+      "stars": 566316,
       "topics": [
         "awesome-list",
         "free",
