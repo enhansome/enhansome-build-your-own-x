@@ -66,11 +66,11 @@
                 "id": 669879380,
                 "language": "Jupyter Notebook",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T15:25:17Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-02T23:34:38Z",
+                "open_issues": 14,
                 "owner": "rasbt",
                 "repo": "LLMs-from-scratch",
-                "stars": 109399,
+                "stars": 109474,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -111,7 +111,7 @@
                 "open_issues": 46,
                 "owner": "langchain-ai",
                 "repo": "rag-from-scratch",
-                "stars": 10214,
+                "stars": 10216,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:41:04.127Z"
@@ -128,11 +128,11 @@
                 "id": 942696497,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T21:17:08Z",
+                "last_commit": "2026-12-03T02:22:03Z",
                 "open_issues": 4,
                 "owner": "rasbt",
                 "repo": "reasoning-from-scratch",
-                "stars": 6166,
+                "stars": 6173,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -173,7 +173,7 @@
                 "open_issues": 8,
                 "owner": "itsdecodingai",
                 "repo": "building-a-coding-agent-from-scratch-course",
-                "stars": 1323,
+                "stars": 1328,
                 "topics": [
                   "ai-agent",
                   "ai-coding-assistant",
@@ -266,7 +266,7 @@
                 "open_issues": 2,
                 "owner": "nambrot",
                 "repo": "blockchain-in-js",
-                "stars": 1132,
+                "stars": 1131,
                 "topics": [
                   "bitcoin",
                   "blockchain",
@@ -417,7 +417,7 @@
                 "open_issues": 20,
                 "owner": "Fewbytes",
                 "repo": "rubber-docker",
-                "stars": 3257,
+                "stars": 3258,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:41:04.127Z"
@@ -714,7 +714,7 @@
                 "open_issues": 84,
                 "owner": "BrunoLevy",
                 "repo": "learn-fpga",
-                "stars": 3808,
+                "stars": 3807,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:41:04.127Z"
@@ -742,7 +742,7 @@
                 "open_issues": 16,
                 "owner": "jamiebuilds",
                 "repo": "the-super-tiny-compiler",
-                "stars": 28552,
+                "stars": 28551,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:41:04.127Z"
@@ -763,7 +763,7 @@
                 "open_issues": 25,
                 "owner": "DoctorWkt",
                 "repo": "acwj",
-                "stars": 13546,
+                "stars": 13550,
                 "topics": [
                   "c",
                   "compiler",
@@ -789,7 +789,7 @@
                 "open_issues": 61,
                 "owner": "kanaka",
                 "repo": "mal",
-                "stars": 10778,
+                "stars": 10780,
                 "topics": [
                   "bash",
                   "c",
@@ -852,7 +852,7 @@
                 "open_issues": 4,
                 "owner": "nornagon",
                 "repo": "jonesforth",
-                "stars": 1142,
+                "stars": 1144,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:41:04.127Z"
@@ -1025,7 +1025,7 @@
                 "open_issues": 445,
                 "owner": "trekhleb",
                 "repo": "javascript-algorithms",
-                "stars": 196777,
+                "stars": 196760,
                 "topics": [
                   "algorithm",
                   "algorithms",
@@ -1055,7 +1055,7 @@
                 "open_issues": 29,
                 "owner": "relativty",
                 "repo": "Relativty",
-                "stars": 7276,
+                "stars": 7277,
                 "topics": [
                   "diy",
                   "hardware",
@@ -1113,7 +1113,7 @@
                 "open_issues": 33,
                 "owner": "jamesroutley",
                 "repo": "write-a-hash-table",
-                "stars": 4404,
+                "stars": 4405,
                 "topics": [
                   "c",
                   "data-structures",
@@ -1322,7 +1322,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T21:57:58.247Z",
+    "last_updated": "2026-12-03T03:10:13.430Z",
     "original_repository_info": {
       "archived": false,
       "description": "Master programming by recreating your favorite technologies from scratch.",
@@ -1331,10 +1331,10 @@
       "language": "Markdown",
       "license": null,
       "last_commit": "2026-11-19T05:32:02Z",
-      "open_issues": 653,
+      "open_issues": 654,
       "owner": "codecrafters-io",
       "repo": "build-your-own-x",
-      "stars": 566804,
+      "stars": 567070,
       "topics": [
         "awesome-list",
         "free",
